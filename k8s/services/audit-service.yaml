@@ -30,7 +30,7 @@ apiVersion: apps/v1
     app.kubernetes.io/name: audit-service
     app.kubernetes.io/part-of: banking-platform
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: audit-service
