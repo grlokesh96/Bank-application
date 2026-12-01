@@ -30,7 +30,7 @@ apiVersion: apps/v1
     app.kubernetes.io/name: reports-service
     app.kubernetes.io/part-of: banking-platform
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: reports-service
