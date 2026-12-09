@@ -194,6 +194,11 @@ jobs:
       - uses: github/codeql-action/analyze@v4
         with:
           category: /language:${{ matrix.language }}
+          # This repo has GitHub Code Scanning default setup enabled; uploading
+          # SARIF from an advanced configuration conflicts with it (the analyze
+          # step fails with "default setup is enabled"). Run the analysis but
+          # let default setup own the Code Scanning upload.
+          upload: never
 
   eslint:
     name: 7. ESLint (${{ matrix.dir }})
