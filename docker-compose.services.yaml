@@ -248,3 +248,5 @@ services:
     depends_on: [api-gateway]
     restart: unless-stopped
     ports: ["3000:8080"]
+    volumes:
+      - ./frontend/nginx.compose.conf:/etc/nginx/conf.d/default.conf:ro
